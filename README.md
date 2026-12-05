@@ -8,6 +8,8 @@ Uso datos para mejorar procesos: **control estadístico de procesos, diseño de 
 - ✅ Auditor interno de calidad NTC ISO 9001 (SENA)
 - 🎯 Busco **prácticas profesionales** en analítica de datos, calidad o mejora de procesos
 
+🌐 **Portafolio:** [andres-beleno.github.io](https://andres-beleno.github.io)
+
 **Herramientas:** Python · R · Power BI · Excel · Minitab · GAMS · SketchUp · HTML/JavaScript
 
 ---
